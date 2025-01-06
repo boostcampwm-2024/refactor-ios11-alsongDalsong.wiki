@@ -12,7 +12,7 @@
 | <img width=300 src="https://github.com/user-attachments/assets/5d6e9355-7738-4361-92cd-824ad6d6b470"> | <img width=300 src="https://github.com/user-attachments/assets/a12d8c07-2e50-460c-b5b1-e686e00a3cf2"> | <img width=300 src="https://github.com/user-attachments/assets/41b05c64-06e6-4559-8cf1-4d302f1e4ad5"> |
 | :--: | :--: | :--: |
 
-# 팀 - iOS11
+## 팀 - iOS11
 
 <table>
   <tr align=center>
