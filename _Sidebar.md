@@ -30,6 +30,7 @@
 ## 🚨 트러블 슈팅
 
 ## 📔 학습 정리
+- [머지 방법과 장단점](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/머지-방법과-장단점)
 
 ## 💡 아이디어
 - [AI 관련 아이디어](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/AI-관련-아이디어)
