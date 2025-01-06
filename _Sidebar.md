@@ -1,0 +1,32 @@
+# 알쏭달쏭
+
+## 📚 규칙
+- [그라운드 규칙](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/그라운드-규칙)
+- [커밋 규칙](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/커밋-규칙)
+- [브랜치 규칙](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/브랜치-규칙)
+- [이슈 규칙](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/이슈-규칙)
+- [PR 규칙](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/PR-규칙)
+
+## 🎤 프로젝트
+
+- [리팩토링 계획](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/리팩토링-계획)
+- [릴리즈 노트](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/릴리즈-노트)
+
+## 📋 회의록 & 회고
+
+<details>
+<summary><b>📌 1주차</b></summary>
+<ul>
+  <li><a href="/your-repo/wiki/Page1">250106 회의록</a></li>
+  <li><a href="/your-repo/wiki/Page1">250107 회의록</a></li>
+  <li><a href="/your-repo/wiki/Page1">250108 회의록</a></li>
+  <li><a href="/your-repo/wiki/Page1">250109 회의록</a></li>
+  <li><a href="/your-repo/wiki/Page1">250110 팀회고</a></li>
+</ul>
+</details>
+
+## 💡 핵심 경험
+
+## 🚨 트러블 슈팅
+
+## 📔 학습 정리
