@@ -11,8 +11,6 @@
 
 ## 🎼 iOS11
 
-### 팀원
-
 <table>
   <tr align=center>
     <td width="160px"><img src="https://avatars.githubusercontent.com/u/86788943?v=4"></td>
