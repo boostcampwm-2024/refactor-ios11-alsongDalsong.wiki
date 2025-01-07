@@ -31,7 +31,7 @@
 
 ## 📔 학습 정리
 - [[기술공유] 머지 방법과 장단점](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/[기술공유]-머지-방법과-장단점)
-- [About Instruments APP 간단한 사용법]()
+- [[학습공유]About Instruments APP 간단한 사용법](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/About-Instruments-APP)
 
 ## 💡 아이디어
 - [AI 관련 아이디어](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/AI-관련-아이디어)
