@@ -9,7 +9,7 @@
 
 ## 🎤 프로젝트
 
-- [리팩토링 계획](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/리팩토링-계획)
+- [리팩토링 계획](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/프로젝트-리팩토링-계획)
 - [릴리즈 노트](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/릴리즈-노트)
 
 ## 📋 회의록 & 회고
