@@ -26,7 +26,7 @@
 </details>
 
 ## 🧑🏻‍💻 핵심 경험
-- [프로필이미지 로딩 시간 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/프로필-이미지-로딩-시간-개선)
+- [프로필 이미지 로딩 시간 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/프로필-이미지-로딩-시간-개선)
 - [메모리 누수 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/메모리-누수-개선)
 
 ## 🚨 트러블 슈팅
