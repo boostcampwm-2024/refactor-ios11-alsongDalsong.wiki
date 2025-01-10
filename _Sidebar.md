@@ -37,6 +37,8 @@
 - [[학습공유] 머지 방법과 장단점](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/[학습공유]-머지-방법과-장단점)
 - [[학습공유] About Instruments APP 간단한 사용법](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/About-Instruments-APP)
 - [[학습공유] 저장공간 최적화를 위한 캐싱 알고리즘](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/저장공간-최적화를-위한-캐싱-알고리즘)
+- [[학습공유] 비동기 취소](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/비동기-취소)
+
 
 ## 💡 아이디어
 - [AI 관련 아이디어](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/AI-관련-아이디어)
