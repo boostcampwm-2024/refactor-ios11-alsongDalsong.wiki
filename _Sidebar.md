@@ -29,7 +29,7 @@
 - [프로필 이미지 로딩 시간 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/프로필-이미지-로딩-시간-개선)
 - [메모리 누수 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/메모리-누수-개선)
 - [앱 용량 증가: 캐싱 데이터 관리](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/캐싱-데이터-관리)
-- [동기화 딜레이 시간 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/%EB%8F%99%EA%B8%B0%ED%99%94-%EB%94%9C%EB%A0%88%EC%9D%B4-%EC%8B%9C%EA%B0%84-%EA%B0%9C%EC%84%A0)
+- [동기화 딜레이 시간 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/동기화-딜레이-시간-개선)
 
 
 ## 🚨 트러블 슈팅
