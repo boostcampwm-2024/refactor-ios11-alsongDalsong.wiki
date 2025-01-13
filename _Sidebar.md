@@ -25,6 +25,17 @@
 </ul>
 </details>
 
+<details>
+<summary><b>📌 2주차</b></summary>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250106-회의록">250113 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250107-회의록">250114 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250108-회의록">250115 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250109-회의록">250116 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250110-팀회고">250117 팀회고</a></li>
+</ul>
+</details>
+
 ## 🧑🏻‍💻 문제파악 및 수치화
 - [프로필 이미지 로딩 시간 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/프로필-이미지-로딩-시간-개선)
 - [메모리 누수 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/메모리-누수-개선)
