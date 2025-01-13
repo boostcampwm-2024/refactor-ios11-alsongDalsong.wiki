@@ -9,17 +9,23 @@ Apple Music Catalog에 접근하는 API 뿐만 아니라 관련된 SwiftUI View�
 1번을 제외한 2,3번은 추가적인 인증 요청 필요.
 
 ## PlayableMusicItems
-1. Song
-2. Album
+
+### Song
+<img width="1455" alt="image" src="https://github.com/user-attachments/assets/e4279997-b3f5-4706-a525-877331bdcb82" />
+
+### Album
 <img width="1231" alt="image" src="https://github.com/user-attachments/assets/ab43eb07-1ddc-48ae-a804-ee96728a848e" />
-3. Playlist
+
+### Playlist
 <img width="1475" alt="image" src="https://github.com/user-attachments/assets/3921ec58-8d41-4e9e-9186-bd9f793f725c" />
-4. Station
+
+### Station
 <img width="1484" alt="image" src="https://github.com/user-attachments/assets/010ae168-7456-4b07-892b-d75d927f7908" />
-5. Track (Album, Playlist를 이용한 접근을 할 시에, Song과는 약간 다름. Track은 Album, Playlist와의 Relation을 가진 반면 Song은 단독적인 개체임)
+
+### Track (Album, Playlist를 이용한 접근을 할 시에, Song과는 약간 다름. Track은 Album, Playlist와의 Relation을 가진 반면 Song은 단독적인 개체임)
 <img width="1480" alt="image" src="https://github.com/user-attachments/assets/428c3298-1207-4d47-8c09-01c91dcf72ed" />
 
-6. RecentlyPlayedMusicItem (최근 검색한 목록)
+### RecentlyPlayedMusicItem (최근 검색한 목록)
 <img width="1243" alt="image" src="https://github.com/user-attachments/assets/90a670dd-0a6c-4787-a953-0bf195ddb6a4" />
 
 ## 검색을 통해 가져오기
@@ -118,6 +124,8 @@ Top Results는 현재까지 검색어를 기준으로 가장 많이 찾은 결�
 
 TopResults는 enum의 연관값을 통해 가져오게 됨. 가져오려면 if case let 등 연관값 가져오는 방식을 이용해야함.
 
+### TopResult
+
 ```swift
 public enum TopResult : MusicItem, Equatable, Hashable, Identifiable, Sendable {
 
@@ -156,6 +164,24 @@ public enum TopResult : MusicItem, Equatable, Hashable, Identifiable, Sendable {
 }
 ```
 
+### TopResult 값 가져오는 예시(Song)
+
+```swift
+
+let music = result.topResults.compactMap { topResult -> ASEntity.Music? in
+    if case .song(let song) = topResult {
+        return ASEntity.Music(
+            id: song.id.rawValue,
+            title: song.title,
+            artist: song.artistName,
+            artworkUrl: song.artwork?.url(width: 300, height: 300),
+            previewUrl: song.previewAssets?.first?.url,
+            artworkBackgroundColor: song.artwork?.backgroundColor?.toHex()
+        )
+    }
+    return nil
+}
+```
 
 ## 재생
 
