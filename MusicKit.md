@@ -1,12 +1,12 @@
 클라이언트 프레임워크 
 Apple Music Catalog에 접근하는 API 뿐만 아니라 관련된 SwiftUI View를 제공
 
-1. Native 기기 (iPhone, Mac, iPad ...)
+1. Swift (iPhone, Mac, iPad ...)
 2. Web
-3. Android 기기
+3. Android
 
-1번은  [Certificates, Identifiers & Profiles](https://developer.apple.com/account/resources)에서 토큰을 활성화 하여 사용 가능
-1번을 제외하면 추가적인 인증 요청 필요.
+[Certificates, Identifiers & Profiles](https://developer.apple.com/account/resources)에서 토큰을 활성화 하여 사용 가능
+1번을 제외한 2,3번은 추가적인 인증 요청 필요.
 
 ## PlayableMusicItems
 1. Song
