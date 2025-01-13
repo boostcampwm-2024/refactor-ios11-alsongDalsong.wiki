@@ -1,5 +1,5 @@
 클라이언트 프레임워크 
-Apple Music Catalog에 접근하는 API 뿐만 아니라 관련된 SwiftUI Viewe를 제공
+Apple Music Catalog에 접근하는 API 뿐만 아니라 관련된 SwiftUI View를 제공
 
 1. Native 기기 (iPhone, Mac, iPad ...)
 2. Web
