@@ -4,7 +4,7 @@
 
 ## 💡 분석 툴 사용
 
-### [Periphery](https://github.com/peripheryapp/periphery)
+### [Periphery](https://github.com/peripheryapp/periphery) 정적 분석 도구
 
 - 사용하지 않는 코드들을 분석해주는 프로그램을 찾게 되었습니다.
 
