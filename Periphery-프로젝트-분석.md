@@ -58,6 +58,6 @@ periphery scan --project alsongDalsong.xcworkspace --schemes alsongDalsong --ret
 
 - `Xcode`에서도 아래와 같이 `Apple Clang - Warnings - All languages` 에서 체크하면 어느정도 찾아주지만 `Periphery`만큼은 못해주는 것 같습니다.
 
-<img width="1681" alt="스크린샷 2025-01-14 21 47 40" src="https://github.com/user-attachments/assets/7a58b842-4627-4bc5-b58b-6e82ed7c4e58" />
+<img width="1200" src="https://github.com/user-attachments/assets/7a58b842-4627-4bc5-b58b-6e82ed7c4e58" />
 
 
