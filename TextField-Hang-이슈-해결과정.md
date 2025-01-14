@@ -91,8 +91,8 @@ override func layoutSubviews() {
 ## TMI
 
 ## TextField를 클릭했을 때 발생한 행 (약 300ms)
-빈 깡통 프로젝트에서 TextField를 클릭했을 때도 300ms의 행이 발생함.
-하지만 실제 앱을 실행했을 때는 크게 받는 느낌은 들지않음. Xcode에서 Run했을 때만 뭔가.. 발생하는 느낌
+빈 깡통 프로젝트에서 TextField를 클릭했을 때도 300ms의 행이 발생하긴 합니다.
+Xcode에서 Run했을 때만 뭔가.. 발생하는 느낌이 들었습니다(찝찝하네용) 실제 앱을 빌드만 시켜놓고, 따로 앱을 실행했을 때는 행이 크게 받는 느낌은 들지 않었습니다.
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/d2aa50ad-3ac2-4987-88b3-2ce193047143" />
 
