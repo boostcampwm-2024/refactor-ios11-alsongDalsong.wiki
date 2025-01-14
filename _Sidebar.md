@@ -40,7 +40,7 @@
 - [메모리 누수 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/메모리-누수-개선)
 - [앱 용량 증가: 캐싱 데이터 관리](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/캐싱-데이터-관리)
 - [동기화 딜레이 시간 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/동기화-딜레이-시간-개선)
-- [Audio 파형 뷰 수치화](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/Audio-파형-뷰-수치화)
+- [Audio 파형 뷰 수치화](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/게임-내-오디오-비쥬얼라이즈-뷰-시간-측정)
 
 ## ♻️ 문제 해결 과정
 - [프로필 이미지 로딩 시간 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/프로필-이미지-로딩-시간-개선)
