@@ -44,10 +44,10 @@ periphery scan --project alsongDalsong.xcworkspace --schemes alsongDalsong --ret
 
 #### 총 경고 개수: 171개
 - 사용되지 않는 함수: 82개
-- 사용되지 않는 프로퍼티: 58개
-- 사용되지 않는 초기화 메서드: 16개
+- 사용되지 않는 속성: 58개
+- 사용되지 않는 init: 16개
 - 사용되지 않는 Enum, Struct: 4개
-- 사용되지 않는 모듈 임포트: 11개
+- 사용되지 않는 import: 11개
 
 ## ♻️ 해결 방안
 
