@@ -48,6 +48,7 @@
 - [캐시메모리 개선](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/캐시-메모리-개선)
 - [TextField Hang 이슈 해결과정](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/TextField-Hang-이슈-해결과정)
 - [미사용 코드 정리](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/미사용-코드-정리)
+- [동기화 딜레이 시간 개선 과정](https://github.com/boostcampwm-2024/동기화-딜레이-시간-개선-과정)
 
 ## 🚨 트러블 슈팅
 
