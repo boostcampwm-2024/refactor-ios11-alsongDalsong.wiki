@@ -55,6 +55,8 @@
 - [[학습공유] 저장공간 최적화를 위한 캐싱 알고리즘](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/저장공간-최적화를-위한-캐싱-알고리즘)
 - [[학습공유] 비동기 취소 예시 코드](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/비동기-취소-예시-코드)
 
-
 ## 💡 아이디어
+
+## 🤖 AI
+
 - [AI 관련 아이디어](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/AI-관련-아이디어)
