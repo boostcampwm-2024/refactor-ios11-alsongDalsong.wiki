@@ -61,7 +61,6 @@
 - [[학습공유] About Instruments APP 간단한 사용법](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/About-Instruments-APP)
 - [[학습공유] 저장공간 최적화를 위한 캐싱 알고리즘](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/저장공간-최적화를-위한-캐싱-알고리즘)
 - [[학습공유] 비동기 취소 예시 코드](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/비동기-취소-예시-코드)
-- [[학습공유] Actor의 기초](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/Actor의-기초)
 
 ## 💡 아이디어
 
