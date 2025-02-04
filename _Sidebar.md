@@ -86,3 +86,14 @@
 
 - [AI 관련 공유 내용](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/AI-관련-공유-내용)
 - [AI 관련 아이디어](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/AI-관련-아이디어)
+
+<details>
+<summary><b>📌 4주차 개발일지</b></summary>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/개발일지-건우님">건우님</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/개발일지-인예님">인예님</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/개발일지-현준님">현준님</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/개발일지-승재님">승재님</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/개발일지-민하님">민하님</a></li>
+</ul>
+</details>
