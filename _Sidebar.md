@@ -100,3 +100,5 @@
 </ul>
 </details>
 
+## 자료
+- [오디오 데이터 증강 스크립트](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/오디오파일-Pitch-변경-스크립트)
