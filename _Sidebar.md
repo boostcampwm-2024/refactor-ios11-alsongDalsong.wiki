@@ -50,6 +50,7 @@
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250204-회의록">250204 회의록</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250205-회의록">250205 회의록</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250206-회의록">250206 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250207-회의록">250207 회의록</a></li>
 </ul>
 </details>
 
