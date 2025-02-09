@@ -28,7 +28,6 @@
 <summary><b>📌 2주차</b></summary>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250113-회의록">250113 회의록</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250114-회의록">250114 회의록</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250115-회의록">250115 회의록</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250116-회의록">250116 회의록</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250117-팀회고">250117 팀회고</a></li>
