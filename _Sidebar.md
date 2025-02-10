@@ -53,7 +53,7 @@
 <details>
 <summary><b>📌 5주차</b></summary>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250204-회의록">250210 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250210-회의록">250210 회의록</a></li>
 </ul>
 </details>
 
