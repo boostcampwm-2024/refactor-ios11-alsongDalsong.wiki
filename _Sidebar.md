@@ -86,7 +86,7 @@
 ## 개발일지
 
 <details>
-<summary><b>📌 4주차 개발일지</b></summary>
+<summary><b>📌 체크아웃 - 개발일지</b></summary>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/개발일지-건우님">건우님</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/개발일지-인예님">인예님</a></li>
