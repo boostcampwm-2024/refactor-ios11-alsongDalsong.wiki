@@ -56,7 +56,7 @@
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250210-회의록">250210 회의록</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250211-회의록">250211 회의록</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250213-%ED%9A%8C%EC%9D%98%EB%A1%9D">250213 회의록</a>
-  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250211-회의록">250214 팀회고</a></li></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250214-팀회고">250214 팀회고</a></li></li>
 </ul>
 </details>
 
