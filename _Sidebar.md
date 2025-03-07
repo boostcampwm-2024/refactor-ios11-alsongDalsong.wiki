@@ -70,6 +70,13 @@
 </ul>
 </details>
 
+<details>
+<summary><b>📌 7주차</b></summary>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250307-회의록">250307 회의록</a></li>
+</ul>
+</details>
+
 ## 🧑🏻‍💻 문제파악 및 수치화
 - [프로필 이미지 로딩 시간 딜레이](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/프로필-이미지-로딩-시간-딜레이)
 - [앱 용량 증가: 캐싱 데이터 관리](https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/캐싱-데이터-관리)
